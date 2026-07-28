@@ -2,8 +2,6 @@
 
 # 🎮 InGame
 
-> **Your gateway to the best of indie gaming.**
-
 ## 📖 About the Project
 
 **InGame** is a community-driven portal dedicated to the indie gaming scene. Built for players who enjoy discovering creative experiences beyond the mainstream, the platform brings together reviews, recommendations, and curated content celebrating independent game development.
@@ -11,6 +9,10 @@
 ## 🕹️ How It Works
 
 The platform features reviews, editorials, curated lists, and community recommendations covering indie games. Visitors can discover hidden gems, read honest reviews, and stay up to date with the latest releases and trends in independent gaming.
+
+## 🚀 Built With
+
+- **Lovable** – AI-powered application development
 
 ---
 
