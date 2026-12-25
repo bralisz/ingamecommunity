@@ -10,10 +10,6 @@
 
 The platform features reviews, editorials, curated lists, and community recommendations covering indie games. Visitors can discover hidden gems, read honest reviews, and stay up to date with the latest releases and trends in independent gaming.
 
-## 🚀 Built With
-
-- **Lovable** – AI-powered application development
-
 ---
 
 ## 💼 Hire Me
